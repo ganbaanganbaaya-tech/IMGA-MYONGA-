@@ -1,1 +1,2 @@
-# IMGA-MYONGA-
+# IMGA MYONGA Business v3
+Node.js 22.13+. Set ADMIN_PASSWORD (at least 12 characters), then npm start. Staff dashboard: /admin.html. Set DB_PATH to persistent storage and COOKIE_SECURE=1 behind HTTPS. SQLite is created automatically. Use persistent Node hosting, not ephemeral Vercel storage. Back up database regularly. Orders are requests, not payments. Before launch add public form abuse protection, privacy policy, monitoring and security review. No payment integration, SMS, QR generation or complete multilingual support.
